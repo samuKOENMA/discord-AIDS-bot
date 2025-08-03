@@ -8,7 +8,7 @@ const client = new Client({
 });
 
 const BOT_TOKEN = process.env.BOT_TOKEN;
-const CHANNEL_ID = '1401490446865272833';
+const CHANNEL_ID = '1401648334870941726';
 
 client.on('ready', () => {
     console.log(`Bot ist online als ${client.user.tag}!`);
@@ -25,7 +25,7 @@ client.on('guildScheduledEventCreate', async (event) => {
                 day: '2-digit', 
                 hour: '2-digit', 
                 minute: '2-digit' 
-            })}**\n${eventUrl}`);
+            })}**\n||@everyone|| ||${eventUrl}||`);
         }
     } catch (error) {
         console.error('Fehler beim Senden der Nachricht:', error);
